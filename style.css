@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color:#080808;
+    color: #fff;
+}
+
+.header{
+    background-color: black;
+    position: cover;
+    height: 100vh;
+    width:100%;
+    background-image: url("image/hero.png");
+    background-size: contain;
+     background-position: right;
+     background-repeat: no-repeat;
+     background-attachment: fixed;
+   
+    /* flex-wrap: wrap; */
+    
+}
+.fullnav{
+    display: flex;
+    
+}
+.name{
+    /* background-color: pink; */
+ color: white;
+ height: 10vh;
+ width: 50%;
+ margin: 1% 10%;
+ font-size: 120%;
+
+
+}
+.name span{
+    color:rgb(247, 0, 255);
+    font-family:Georgia, Times, 'Times New Roman', serif;
+    font-size: 130%;
+}
+.navbar{
+    /* background-color: red; */
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 3% 2% 4% 10%; /*top,right bottom left*/
+   
+   
+}
+.navbar p a{
+   color: aliceblue;
+    text-decoration: none;
+  position: relative;   /* so pseudo-element stays under */
+  padding-bottom: 5px; 
+}
+
+
+.navbar p a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;            /* aligns underline at bottom */
+  width: 20%;
+  height: 2px;
+  background: red;
+  transition: width 0.3s ease;  /* smooth animation */
+}
+
+.navbar p a:hover::after {
+  width: 100%;  /* expands fully on hover */
+}
+
+.desc{
+    margin:6% 0% 0% 10%;
+}
+.desc p{
+    font-size: 1.8rem;
+    margin-bottom: 3%;
+}
+.desc h1{
+    font-size: 4rem;
+    margin-bottom: 3%;
+}
+.desc span{
+    color: rgb(247, 0, 255);
+}
+.aboutme {
+    /* margin-top: 100vh; starts after the header full screen */
+    /* margin:2rem */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    opacity:0;
+    /* background-color: red; */
+}
+.aboutme .img{
+    height: 70%;
+    width: 40%;
+    background-image: url("image/details.jpeg");
+    background-size: cover;
+    margin: 4% 0% 4% 10%;
+    border-radius: 20px;
+}
+.aboutme .ab {
+
+    height: 70%;
+    width: 60%;
+    background: cyan;
+}
+.aboutme .ab .some{
+    height: 20%;
+    width: 50%;
+    /* margin:4% 10% 60% 0%; */
+    background: pink;
+
+}
+.aboutme .ab .about{
+    height: 60%;
+    width: 50%;
+    background-color: blue;
+    display: flex;
+    justify-content: space-around;
+    margin: 10% 40% 4% 0%;
+    /* margin: 20% 20% 70% 0%; */
+}
+.aboutme .ab .about p a {
+
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+
+}
+
+.aboutme .ab .about p a:hover {
+    color: rgb(247, 0, 255);
+}
